@@ -2,7 +2,7 @@
 
 Uma Pokédex moderna e interativa construída com HTML, CSS e JavaScript vanilla, utilizando a [PokéAPI](https://pokeapi.co/).
 
-![Pokédex Preview](https://via.placeholder.com/600x400/ff4757/ffffff?text=Pok%C3%A9dex)
+[Pokédex Preview](https://jvictorveloso.github.io/Pokedex/)
 
 ## ✨ Funcionalidades
 
@@ -112,7 +112,7 @@ Este projeto está sob a licença MIT. Veja o arquivo [LICENSE](LICENSE) para ma
 
 ## 📱 Demo
 
-🌐 **[Ver Demo ao Vivo](https://seu-usuario.github.io/pokedex)**
+🌐 **[Ver Demo ao Vivo](https://jvictorveloso.github.io/Pokedex/)**
 
 ---
 
